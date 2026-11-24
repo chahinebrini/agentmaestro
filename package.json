@@ -1,0 +1,65 @@
+{
+  "name": "agentmaestro",
+  "version": "0.1.0",
+  "description": "Local coordination layer for AI coding agents",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "bin",
+    "assets"
+  ],
+  "bin": {
+    "agentmaestro": "./bin/agentmaestro.js"
+  },
+  "scripts": {
+    "build": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\" && tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.10.1",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "better-sqlite3": "^12.11.1",
+    "bonjour-service": "^1.4.4",
+    "commander": "^13.1.0",
+    "fastify": "^5.12.8",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.20.5",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.1"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "claude",
+    "codex",
+    "kimi",
+    "collaboration"
+  ],
+  "license": "MIT",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3"
+    ]
+  },
+  "author": "Chahine Brini",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OWNER/agentmaestro.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OWNER/agentmaestro/issues"
+  },
+  "homepage": "https://github.com/OWNER/agentmaestro#readme"
+}
