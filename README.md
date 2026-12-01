@@ -67,7 +67,7 @@ In a second terminal, create a task and play it through:
 ```bash
 agentmaestro task create --title "Add a CSV export" --role implementer --priority high
 agentmaestro task assign TSK-0001 --agent dev-1
-agentmaestro start dev-1                 # claims the task and prints it
+agentmaestro work --agent dev-1 --role implementer   # claims the task and prints it
 agentmaestro task review TSK-0001        # the implementer submits
 agentmaestro task reopen TSK-0001 --feedback "Please add a header row"
 agentmaestro work --agent dev-1 --role implementer   # receives the feedback
