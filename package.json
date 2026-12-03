@@ -11,7 +11,7 @@
     "assets"
   ],
   "bin": {
-    "agentmaestro": "./bin/agentmaestro.js"
+    "agentmaestro": "bin/agentmaestro.js"
   },
   "scripts": {
     "build": "node -e \"fs.rmSync('dist',{recursive:true,force:true})\" && tsc",
