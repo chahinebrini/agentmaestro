@@ -56,10 +56,10 @@
   "author": "Chahine Brini",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OWNER/agentmaestro.git"
+    "url": "git+https://github.com/chahinebrini/agentmaestro.git"
   },
   "bugs": {
-    "url": "https://github.com/OWNER/agentmaestro/issues"
+    "url": "https://github.com/chahinebrini/agentmaestro/issues"
   },
-  "homepage": "https://github.com/OWNER/agentmaestro#readme"
+  "homepage": "https://github.com/chahinebrini/agentmaestro#readme"
 }

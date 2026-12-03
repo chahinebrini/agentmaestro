@@ -42,7 +42,7 @@ that wait for work (`agentmaestro work`) need the hub.
 Requires Node.js 22.19 or newer, pnpm and git. The package is not on npm yet.
 
 ```bash
-git clone https://github.com/OWNER/agentmaestro.git
+git clone https://github.com/chahinebrini/agentmaestro.git
 cd agentmaestro
 pnpm install
 npm pack
